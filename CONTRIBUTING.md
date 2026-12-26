@@ -1,41 +1,28 @@
 # How to contribute
 
-Thank you for wanting to help. You do not have to be a CTO, and you do not have to write a whole page. Someone who tells us that a sentence makes no sense has helped every reader who comes after them.
+The most useful thing you can send is a report from practice. You tried an exercise, and it worked, or it was a waste of time. Open an issue and tell us what happened.
 
-## What helps most
+Better links, clearer sentences and corrected mistakes are welcome as pull requests, without asking first. If you would like to suggest a new skill, please open an issue before you write it. There are 40 at the moment, and we would rather replace a weak one than have 60.
 
-The best thing you can bring is something from your own work: advice that you have really used, and what happened when you did. If it went badly, that is interesting too.
+## What a skill page looks like
 
-Smaller things are just as welcome. A link that no longer opens, a typo, an example that would be clearer than ours, or a free article that helped you at the right moment.
+All pages in `skills/` are built the same way, and each one can be read in about two minutes:
 
-If it is a typo or a link, send a pull request straight away. If you would like to add a section or a new page, please open an issue first and describe it in a few lines. It would be a pity if you spent your weekend on something that does not fit.
+1. A short explanation of the skill, and of where people usually go wrong
+2. **Practise it**: something to do at your present job, with no course and no budget
+3. **You have it when**: two or so boxes that need a real example
+4. **Read more**: one to four links, each with a reason
 
-## Writing rules
+If you add or rename a page, change the tables in [README.md](README.md) and [progress.md](progress.md) as well.
 
-Write as you would explain it to a colleague over coffee. Use plain words and call the reader "you". If you have to use a technical term, say what it means the first time.
+## A few rules
 
-Be concrete. "Communicate better" is true, and it helps nobody. "Send a three-line update every Friday" is something a person can do this week. When you notice that a sentence could stand in any career book, look for the example behind it and write that down instead.
+Write the way you would talk to a colleague. Use plain words, and prefer an example to a general rule.
 
-Try not to turn everything into bullet points. They are fine for a list of steps or a checklist. An explanation is easier to follow in a paragraph.
+Do not make up stories, quotes or numbers about real people and companies. If you invent an example to explain something, say so. Open every link before you add it, and if you wrote the page behind it or earn money from it, mention that in the pull request.
 
-All stage files have the same sections in the same order, so please keep them. And before you add a piece of advice, search the repo for it. If another page already says it, a link is better than saying it twice. We leave out advertising, for products and for people.
+Leave out names and details by which a company or a colleague could be recognised. And if you used an AI tool, check the facts and links yourself, because these tools make up both.
 
-## Truth rules
+You will see a few hidden comments that begin with `[CK STORY`. They mark places for stories from the author, so please leave them where they are.
 
-These matter more than the style.
-
-Do not make up stories, quotes, numbers or salaries. If you invent an example to explain something, that is fine, as long as the text says that it is made up. If you quote a real company or a study, link to the original and check that it really says what you write.
-
-Open each link before you add it, and give it one line that says why it is worth the reader's time. Every stage file has room for up to five resources at the end. If they are taken, put yours into [RESOURCES.md](RESOURCES.md), or tell us which of the five it should replace.
-
-You may use an AI tool to help you write. You are still the one who has to check every fact and every link, because these tools invent both. And please keep private things private. Change the details if a story could be recognised by your company or by a colleague.
-
-In some files you will find a hidden comment like `<!-- [CK STORY: ...] -->`. It marks a place where the author wants to add a personal story, so please leave it there.
-
-## How to send a change
-
-Fork the repo, make a branch, and keep each pull request to one kind of change. A corrected link and a new section are easier to look at if they arrive separately. The template will ask you a few short questions. Answer them in your own words, and do not worry if your English is not perfect. We can repair that together.
-
-## License
-
-When you contribute, you agree that your work is shared under [CC BY 4.0](LICENSE), like everything else here.
+By contributing, you agree to share your work under [CC BY 4.0](LICENSE).

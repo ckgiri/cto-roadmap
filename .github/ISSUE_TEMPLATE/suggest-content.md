@@ -1,6 +1,6 @@
 ---
 name: Suggest something new
-about: Advice, an example, a template, a topic or a link that is missing
+about: A better exercise, a link, or a skill that is missing
 title: "Idea: "
 ---
 
@@ -12,6 +12,6 @@ title: "Idea: "
 
 **Have you tried it at work? What happened?** (It is also interesting if it went badly. Please leave out names and anything that is private.)
 
-**Where would it fit?** (A stage, a topic, a template, or "no idea".)
+**Where would it fit?** (Which skill or level, or "no idea".)
 
 **Is there a link that belongs to it?** (If you wrote it yourself or earn money from it, please say so.)
