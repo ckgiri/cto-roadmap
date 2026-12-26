@@ -138,9 +138,62 @@ The order is a suggestion. If you are asked to hire someone next week, go straig
 
 ## Do you need all 40?
 
-No. You do not even have to want to become a CTO. The job is largely about people, money and decisions with half the facts, and there are many good careers that contain less of that. The skills in levels 1 to 3 will help you in any of them.
+No. You do not even have to want to become a CTO. The job is largely about people, money and decisions with half the facts, and there are many good careers that contain less of that. The skills in levels 1 to 3 will help you in any of them. If you are torn between leading people and writing code, read [The Engineer/Manager Pendulum](https://charity.wtf/p/the-engineer-manager-pendulum) by Charity Majors. She argues that you can go back and forth.
 
 Even CTOs do not have all 40. They know which ones they lack, and they work with people who have them.
+
+## Good places to read on
+
+Every skill page ends with its own links, more than 250 in all. These are the ones to start with. Most are free, and the paid books are marked.
+
+**Technology**
+
+- [The Missing Semester](https://missing.csail.mit.edu/) (MIT): the tools that courses tend to leave out, such as the shell, Git and debuggers.
+- [Use The Index, Luke](https://use-the-index-luke.com/): database indexes, explained for developers.
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/): short security guides, one for each topic.
+- [System Design Primer](https://github.com/donnemartin/system-design-primer): the building blocks of large systems, with exercises.
+- [Google SRE books](https://sre.google/books/): how to run services, handle outages and learn from them.
+- [Software Architecture Guide](https://martinfowler.com/architecture/) (Martin Fowler): a way into many years of articles.
+
+**People**
+
+- [Google's code review guide](https://google.github.io/eng-practices/review/): for the author and for the reviewer.
+- [Being Glue](https://www.noidea.dog/glue) (Tanya Reilly): about the work that holds a team together and is easily overlooked.
+- [Questions for our first 1:1](https://larahogan.me/blog/first-one-on-one-questions/) (Lara Hogan): a good list for your first weeks as a lead.
+- [Structured Interviews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/) (US Office of Personnel Management): a fairer way to interview.
+- [Team Topologies: key concepts](https://teamtopologies.com/key-concepts): four kinds of teams and how they work together.
+- [GitLab Handbook: Leadership](https://handbook.gitlab.com/handbook/leadership/): a company that publishes how it wants to be led.
+
+**Business**
+
+- [Don't Call Yourself A Programmer](https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/) (Patrick McKenzie): why companies pay for software at all.
+- [Shape Up](https://basecamp.com/shapeup) (Ryan Singer, free book): planning with a fixed time and a flexible scope.
+- [Three financial statements](https://corporatefinanceinstitute.com/resources/accounting/three-financial-statements/) (Corporate Finance Institute): the reports that you will meet in every leadership meeting.
+- [Default Alive or Default Dead?](https://www.paulgraham.com/aord.html) (Paul Graham): a question about money that every startup should be able to answer.
+- [What is FinOps?](https://www.finops.org/introduction/what-is-finops/) (FinOps Foundation): how engineers and finance can look after cloud costs together.
+
+**Leadership**
+
+- [StaffEng guides](https://staffeng.com/guides/) (Will Larson): how to lead without having people report to you.
+- [Technical Writing](https://developers.google.com/tech-writing) (Google): free courses for engineers.
+- [DORA's software delivery metrics](https://dora.dev/guides/dora-metrics/): what to measure, and which mistakes to avoid.
+- [Your first 90 days as CTO or VP Engineering](https://lethain.com/first-ninety-days-cto-vpe/) (Will Larson): for the time when you have just got the job.
+- [The Startup CTO's Handbook](https://github.com/ZachGoldberg/Startup-CTO-Handbook) (Zach Goldberg): a whole book about the role, free to read on GitHub.
+- [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) (Gene Kim, Kevin Behr and George Spafford, paid book): a novel about an IT department in trouble.
+
+**What really happened**
+
+- [Database outage of January 31](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/) (GitLab, 2017): lost data, and backups that were not there.
+- [Outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare): one rule that used up the processors worldwide.
+- [Online migrations at scale](https://stripe.com/blog/online-migrations) (Stripe): moving hundreds of millions of records while the business keeps running.
+- [Why we're leaving the cloud](https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0) (37signals): a decision and the reasons for it.
+- [A collection of post-mortems](https://github.com/danluu/post-mortems) (Dan Luu): many more reports of this kind.
+
+**Other maps and lists**
+
+- [roadmap.sh](https://roadmap.sh/): roadmaps for languages, tools and technical roles.
+- [awesome-cto](https://github.com/kuchin/awesome-cto): a long, curated list of articles for CTOs.
+- [Engineering Ladders](https://www.engineeringladders.com/): a framework for describing what is expected at each level.
 
 ## Contribute
 
