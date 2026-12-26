@@ -1,8 +1,10 @@
 # CTO Roadmap
 
-**40 skills on the way from developer to CTO, one short page each.**
+**40 skills on the way from developer to CTO, one page each.**
 
-Read a page in two minutes, practise the skill at work for a few weeks, and tick it off when you have a real example. Every page tells you what the skill is, how to practise it in the job you already have, and how you can tell that you have it.
+Read a page in about five minutes, practise the skill at work for a few weeks, and tick it off when you have a real example. Every page explains the skill, shows it in an example, gives you something to try in the job you already have, and tells you how you can see that you have it. At the end there are links for reading on.
+
+Some examples are real, and those link to the source. The others are invented, and they say so.
 
 ## Where to start
 

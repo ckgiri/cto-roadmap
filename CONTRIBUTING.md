@@ -6,12 +6,14 @@ Better links, clearer sentences and corrected mistakes are welcome as pull reque
 
 ## What a skill page looks like
 
-All pages in `skills/` are built the same way, and each one can be read in about two minutes:
+All pages in `skills/` are built the same way, and each one can be read in about five minutes:
 
 1. A short explanation of the skill, and of where people usually go wrong
-2. **Practise it**: something to do at your present job, with no course and no budget
-3. **You have it when**: two or so boxes that need a real example
-4. **Read more**: one to four links, each with a reason
+2. An example. Say so if it is invented, and link to the source if it is real
+3. **Practise it**: something to do at your present job, with no course and no budget
+4. Practical help: a checklist, a table or answers to what usually goes wrong
+5. **You have it when**: two or so boxes that need a real example
+6. **Read more**: about four to eight links, each with a reason
 
 If you add or rename a page, change the tables in [README.md](README.md) and [progress.md](progress.md) as well.
 
